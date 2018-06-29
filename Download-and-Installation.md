@@ -1,6 +1,6 @@
 ## Download
 
-To download the working copy, clone the repository using the command git clone (url).
+To download the working copy, clone the repository using the command **git clone (url)**.
 
 ## Installation
 
